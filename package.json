@@ -2,7 +2,7 @@
   "name": "egm-office-theme-sera",
   "displayName": "EGM Office – Thème SERA",
   "description": "Le hall de SERA – Gérard Perrier Industrie comme pièce d'EGM Office : logo, photos, mobilier et costumes aux couleurs de l'entreprise.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "bastlam",
   "repository": {
     "type": "git",
@@ -33,7 +33,7 @@
     ]
   },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.mjs\"",
     "build": "python tools/build_vsix.py"
   }
 }
