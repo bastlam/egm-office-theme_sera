@@ -1,0 +1,39 @@
+{
+  "name": "egm-office-theme-sera",
+  "displayName": "EGM Office – Thème SERA",
+  "description": "Le hall de SERA – Gérard Perrier Industrie comme pièce d'EGM Office : logo, photos, mobilier et costumes aux couleurs de l'entreprise.",
+  "version": "1.0.0",
+  "publisher": "bastlam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bastlam/egm-office-theme_sera.git"
+  },
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "egmOffice": {
+    "themesApi": 1,
+    "themes": [
+      {
+        "id": "sera",
+        "file": "themes/sera.js",
+        "label": {
+          "en": "SERA",
+          "fr": "SERA",
+          "es": "SERA",
+          "de": "SERA"
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "build": "python tools/build_vsix.py"
+  }
+}
