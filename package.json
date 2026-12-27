@@ -23,6 +23,7 @@
       {
         "id": "sera",
         "file": "themes/sera.js",
+        "vector": "themes/vector/sera.js",
         "label": {
           "en": "SERA",
           "fr": "SERA",
